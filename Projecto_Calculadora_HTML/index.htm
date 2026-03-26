@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Equações</title>
+    <link rel="stylesheet" href="../projecto_Calculadora_CSS/style.css" />
+  <body>
+    <div class="container">
+      <h1>Calculadora de Equações</h1>
+
+      <div class="tabs">
+        <button class="tab active" onclick="mostrarPainel('quadratica')">
+          Quadrática
+        </button>
+        <button class="tab" onclick="mostrarPainel('biquadratica')">
+          Biquadrática
+        </button>
+      </div>
+
+      <div class="painel" id="painel-quadratica">
+       
+        <div class="campo">
+          <label>a:</label>
+          <input type="number" id="q-a" placeholder="ex: 1" />
+        </div>
+        <div class="campo">
+          <label>b:</label>
+          <input type="number" id="q-b" placeholder="ex: -5" />
+        </div>
+        <div class="campo">
+          <label>c:</label>
+          <input type="number" id="q-c" placeholder="ex: 6" />
+        </div>
+
+        <button onclick="calcularQuadratica()">Calcular</button>
+        <div class="resultado" id="resultado-quadratica"></div>
+      </div>
+
+      
+      <div class="painel escondido" id="painel-biquadratica">
+
+        <div class="campo">
+          <label>a:</label>
+          <input type="number" id="b-a" placeholder="ex: 1" />
+        </div>
+        <div class="campo">
+          <label>b:</label>
+          <input type="number" id="b-b" placeholder="ex: -5" />
+        </div>
+        <div class="campo">
+          <label>c:</label>
+          <input type="number" id="b-c" placeholder="ex: 4" />
+        </div>
+
+        <button onclick="calcularBiquadratica()">Calcular</button>
+        <div class="resultado" id="resultado-biquadratica"></div>
+      </div>
+    </div>
+
+<script src="../Projecto_Calculadora_Java_script/script.js"></script>
+  </body>
+</html>
